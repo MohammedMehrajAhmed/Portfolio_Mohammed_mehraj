@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Mehraj Ahmed - Cybersecurity Enthusiast & ADAS Developer</title>
+    <meta name="description" content="Portfolio of Mohammed Mehraj Ahmed - Cybersecurity Expert, Penetration Tester, and ADAS Developer">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-bg"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">M</span>
+                <span class="logo-name">Mehraj</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="typewriter" id="typewriter">Hello! I'm Mohammed Mehraj Ahmed</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="rotating-text" id="rotating-text">Cybersecurity Enthusiast</span>
+                </div>
+                <p class="hero-description">
+                    Passionate Computer Science student specializing in Cybersecurity with hands-on experience in ADAS systems, penetration testing, and ethical hacking.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn--primary">View Projects</a>
+                    <a href="#contact" class="btn btn--outline">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/mohammedmehrajahmed" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/MohammedMehrajAhmed" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:mohammedmehraj054@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <div class="profile-glow"></div>
+                    <div class="profile-avatar">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>
+                        I'm a passionate Computer Science student at GITAM University with a specialization in Cybersecurity. 
+                        Currently maintaining a GPA of 7.44/10 and expected to graduate in May 2026. My journey combines 
+                        academic excellence with practical experience in ADAS systems, penetration testing, and ethical hacking.
+                    </p>
+                </div>
+                <div class="about-highlights" data-aos="fade-left">
+                    <div class="highlight-card" data-aos="fade-up" data-aos-delay="100">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Education</h3>
+                        <p>Computer Science student at GITAM University (Class of 2026)</p>
+                    </div>
+                    <div class="highlight-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Specialization</h3>
+                        <p>Cybersecurity with focus on ethical hacking and penetration testing</p>
+                    </div>
+                    <div class="highlight-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-trophy"></i>
+                        <h3>Academic Performance</h3>
+                        <p>GPA: 7.44/10 with hands-on industry experience</p>
+                    </div>
+                </div>
+            </div>
+            <div class="languages-section" data-aos="fade-up">
+                <h3>Languages</h3>
+                <div class="languages">
+                    <div class="language-item">
+                        <span class="flag">🇮🇳</span>
+                        <span>Hindi (Native)</span>
+                    </div>
+                    <div class="language-item">
+                        <span class="flag">🇺🇸</span>
+                        <span>English (C2)</span>
+                    </div>
+                    <div class="language-item">
+                        <span class="flag">🇮🇳</span>
+                        <span>Telugu (C2)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-date">Feb 2025 – Present</div>
+                    <div class="timeline-content">
+                        <h3>Autonomous Systems Developer Intern</h3>
+                        <h4>Murti Labs - On-Site, Bangalore</h4>
+                        <ul>
+                            <li>Secure data simulation and transmission using Node-Red, WSL and ThingSpeak</li>
+                            <li>Forwarded decrypted data securely to ThingSpeak over HTTPS</li>
+                            <li>Designed and implemented lane-keeping systems using camera and LiDAR</li>
+                            <li>Validated and tested autonomous features ensuring safety and reliability</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>Node-Red</span><span>OpenCV</span><span>Python</span><span>ROS</span><span>Computer Vision</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-date">Jan 2025 – Mar 2025</div>
+                    <div class="timeline-content">
+                        <h3>Web Security Analyst Intern (Bug Bounty)</h3>
+                        <h4>Prompt Infotech - Remote</h4>
+                        <ul>
+                            <li>Explored OAuth 2.0 CSRF, SSRF, file upload vulnerabilities</li>
+                            <li>Hands-on with Burp Suite, authentication flaws, host header attacks</li>
+                            <li>Conducted ethical hacking and penetration testing</li>
+                            <li>Reported bugs through responsible disclosure processes</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>Burp Suite</span><span>OWASP ZAP</span><span>Kali Linux</span><span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-date">April 2025 – May 2025</div>
+                    <div class="timeline-content">
+                        <h3>Cybersecurity Intern</h3>
+                        <h4>The Red Users - Remote, Bangalore</h4>
+                        <ul>
+                            <li>Cybersecurity projects and analysis</li>
+                            <li>2-month intensive cybersecurity training program</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>Cybersecurity Tools</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-date">Feb 2025</div>
+                    <div class="timeline-content">
+                        <h3>Cybersecurity Intern</h3>
+                        <h4>Prodigy InfoTech - Remote, India</h4>
+                        <ul>
+                            <li>Researched brute-force, rainbow table attacks</li>
+                            <li>Developed basic keylogger and tested malware evasion</li>
+                            <li>Created Python-based Caesar Cipher tool</li>
+                            <li>Built password strength assessment tool</li>
+                            <li>Designed packet sniffer tool</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Wireshark</span><span>Socket Programming</span><span>Cryptography</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-header">
+                        <h3>Secure Data Transmission</h3>
+                        <span class="project-company">Murti Labs</span>
+                    </div>
+                    <p>Simulated Sensor Data in Node-Red. Encrypted data at publisher side, used HTTP as broker, decrypted at subscriber, and forwarded to ThingSpeak Cloud.</p>
+                    <div class="tech-stack">
+                        <span>Node-Red</span><span>HTTP</span><span>ThingSpeak</span><span>Encryption</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-header">
+                        <h3>Object Detection Using ArUco Markers</h3>
+                        <span class="project-company">Murti Labs</span>
+                    </div>
+                    <p>Developed real-time object detection system using OpenCV. Tracked road signs and obstacles for SDV safety and navigation.</p>
+                    <div class="tech-stack">
+                        <span>OpenCV</span><span>Python</span><span>Computer Vision</span><span>ArUco Markers</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-header">
+                        <h3>Caesar Cipher Tool</h3>
+                    </div>
+                    <p>Python-based tool for secure text encryption and decryption, showcasing understanding of classical cryptography.</p>
+                    <div class="tech-stack">
+                        <span>Python</span><span>Cryptography</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="project-header">
+                        <h3>Image Encryption Program</h3>
+                    </div>
+                    <p>Created using pixel manipulation techniques such as pixel value swapping and basic mathematical transformations.</p>
+                    <div class="tech-stack">
+                        <span>Python</span><span>Image Processing</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="project-header">
+                        <h3>Password Strength Assessment Tool</h3>
+                    </div>
+                    <p>Built to evaluate user input based on character variety, length, and security best practices.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="project-header">
+                        <h3>Packet Sniffer Tool</h3>
+                    </div>
+                    <p>Designed to capture and analyze live network traffic, reinforcing concepts of network security and packet structures.</p>
+                    <div class="tech-stack">
+                        <span>Python</span><span>Wireshark</span><span>Socket Programming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills & Technologies</h2>
+            <div class="skills-categories">
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Cybersecurity Expertise</h3>
+                    <div class="skill-tags">
+                        <span>Network Security</span>
+                        <span>Threat Analysis</span>
+                        <span>Incident Response</span>
+                        <span>Digital Forensics</span>
+                        <span>IoT Security</span>
+                        <span>AES Encryption</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-tags">
+                        <span>Burp Suite</span>
+                        <span>OWASP ZAP</span>
+                        <span>Kali Linux</span>
+                        <span>Nmap</span>
+                        <span>Wireshark</span>
+                        <span>Node-Red</span>
+                        <span>OpenCV</span>
+                        <span>ROS</span>
+                        <span>ThingSpeak</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+            <div class="certifications-carousel" data-aos="fade-up">
+                <div class="certification-item">
+                    <i class="fab fa-google"></i>
+                    <h4>Google Cybersecurity Professional Certificate</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fab fa-google"></i>
+                    <h4>Google Networks and Network Security</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>TATA Forage Cybersecurity Analyst Simulation</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fab fa-ibm"></i>
+                    <h4>IBM Foundations of Cybersecurity</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Fortinet Certified Associate in Cybersecurity</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fas fa-certificate"></i>
+                    <h4>Fortinet Certified Fundamentals in Cybersecurity</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fas fa-bug"></i>
+                    <h4>PROMPT INFOTECH Bug Bounty Internship</h4>
+                </div>
+                <div class="certification-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Prodigy Infotech Cybersecurity Internship</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Education</h2>
+            <div class="education-items">
+                <div class="education-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>B.Tech, Computer Science (Cybersecurity)</h3>
+                        <h4>GITAM University, Bengaluru</h4>
+                        <p>Expected: May 2026 | GPA: 7.44/10</p>
+                    </div>
+                </div>
+                <div class="education-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>Intermediate (MPC)</h3>
+                        <h4>Alphores Junior College, Warangal</h4>
+                        <p>April 2022</p>
+                    </div>
+                </div>
+                <div class="education-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="education-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3>Secondary School (SSC)</h3>
+                        <h4>Ekashila High School, Warangal</h4>
+                        <p>March 2020</p>
+                    </div>
+                </div>
+            </div>
+            <div class="honors-section" data-aos="fade-up">
+                <h3>Honors & Activities</h3>
+                <div class="honors-list">
+                    <div class="honor-item">
+                        <i class="fas fa-medal"></i>
+                        <span>NCC Cadet for Academic Year 2022–23</span>
+                    </div>
+                    <div class="honor-item">
+                        <i class="fas fa-award"></i>
+                        <span>Contributed to Black Day Event</span>
+                    </div>
+                    <div class="honor-item">
+                        <i class="fas fa-star"></i>
+                        <span>Letter of Recommendation received</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Bangalore, India 560038</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 99089 25818</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>mohammedmehraj054@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://linkedin.com/in/mohammedmehrajahmed" target="_blank">linkedin.com/in/mohammedmehrajahmed</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/MohammedMehrajAhmed" target="_blank">github.com/MohammedMehrajAhmed</a>
+                    </div>
+                </div>
+                <form class="contact-form" data-aos="fade-left" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Mohammed Mehraj Ahmed. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://linkedin.com/in/mohammedmehrajahmed" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/MohammedMehrajAhmed" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:mohammedmehraj054@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
